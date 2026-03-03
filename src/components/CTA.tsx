@@ -19,11 +19,12 @@ export default function CTA() {
 
           <div className="relative mx-auto max-w-2xl text-center">
             <h2 className="text-3xl font-bold tracking-tight md:text-4xl">
-              Ready to automate your calls?
+
+              Ready to never miss a call again?
             </h2>
             <p className="mt-4 text-muted">
-              Start your 7-day free trial today. No credit card required. Go
-              live with your first AI agent in under 30 minutes.
+              Start your 7-day free trial today. No credit card required. Set up
+              your AI agent in minutes and start taking calls right away.
             </p>
 
             {submitted ? (
@@ -60,7 +61,7 @@ export default function CTA() {
                 />
                 <input
                   type="email"
-                  placeholder="you@company.com"
+                  placeholder="you@yourbusiness.com"
                   required
                   className="flex-1 rounded-lg border border-card-border bg-background px-4 py-3 text-sm text-foreground placeholder-muted/60 outline-none transition-colors focus:border-accent"
                 />

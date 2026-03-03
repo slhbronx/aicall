@@ -7,7 +7,7 @@ const features = [
     ),
     title: "AI Voice Agents",
     description:
-      "Deploy human-sounding voice agents for inbound and outbound calls. Handle unlimited concurrent conversations with natural language understanding.",
+      "Human-sounding AI agents answer your calls, handle inquiries, and take messages — just like a real receptionist, but available 24/7.",
   },
   {
     icon: (
@@ -20,7 +20,7 @@ const features = [
     ),
     title: "Smart Scheduling",
     description:
-      "AI agents check availability, book appointments, and send confirmations automatically. Integrates with Google Calendar, Outlook, and Calendly.",
+      "Your AI agent checks availability, books appointments, and sends confirmations automatically. Works with Google Calendar, Outlook, and Calendly.",
   },
   {
     icon: (
@@ -32,7 +32,7 @@ const features = [
     ),
     title: "Real-Time Analytics",
     description:
-      "Track call resolution rates, conversion metrics, and agent performance in real-time dashboards. Export data to your BI tools.",
+      "See exactly how your AI agent is performing. Track call volume, resolution rates, and customer satisfaction from a simple dashboard.",
   },
   {
     icon: (
@@ -45,7 +45,7 @@ const features = [
     ),
     title: "CRM Integration",
     description:
-      "Sync call data, transcripts, and outcomes directly to HubSpot, Salesforce, GoHighLevel, or any CRM via webhooks and APIs.",
+      "Automatically sync call data, transcripts, and leads to HubSpot, Salesforce, or your favorite CRM. No manual data entry.",
   },
   {
     icon: (
@@ -54,9 +54,9 @@ const features = [
         <polyline points="8 6 2 12 8 18" />
       </svg>
     ),
-    title: "Multi-Provider Engine",
+    title: "Outbound Campaigns",
     description:
-      "Connect multiple voice AI providers — Vapi, ElevenLabs, Retell, Deepgram — in one platform. Auto-failover ensures zero downtime.",
+      "Automate follow-ups, reminders, and outreach calls. Upload your contact list, set a schedule, and let AI handle the rest.",
   },
   {
     icon: (
@@ -65,9 +65,9 @@ const features = [
         <path d="M7 11V7a5 5 0 0 1 10 0v4" />
       </svg>
     ),
-    title: "Enterprise Security",
+    title: "Secure & Reliable",
     description:
-      "SOC 2 Type II, HIPAA, and GDPR compliant. End-to-end encryption for all calls, transcripts, and customer data.",
+      "Your data is protected with end-to-end encryption. HIPAA and GDPR compliant, so you can trust your customer data is safe.",
   },
 ];
 
@@ -83,8 +83,8 @@ export default function Features() {
             Everything you need to automate calls
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-muted">
-            A complete AI call center platform that scales with your business.
-            No per-minute markups. No hidden fees.
+            Everything your business needs to automate calls and never
+            miss a customer again.
           </p>
         </div>
 

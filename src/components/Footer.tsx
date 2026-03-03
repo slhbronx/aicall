@@ -23,7 +23,7 @@ export default function Footer() {
               <span className="text-base font-semibold">AICall</span>
             </div>
             <p className="mt-3 text-sm text-muted">
-              AI-powered call center platform for modern businesses.
+              Your AI receptionist that never sleeps. Plans starting at $29/mo.
             </p>
           </div>
 

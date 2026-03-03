@@ -3,64 +3,50 @@ const plans = [
     name: "Starter",
     price: "$29",
     period: "/month",
-    description: "For teams testing AI call automation with their first clients.",
+    description: "Perfect for small businesses and solo professionals getting started with AI calls.",
     features: [
-      "Up to 3 client portals",
-      "White-label branding",
-      "AI voice agents",
+      "1 AI voice agent",
+      "Up to 100 calls/month",
+      "Inbound call handling",
+      "Appointment booking",
       "Call recordings & transcripts",
-      "Basic analytics",
       "Email support",
     ],
     cta: "Start Free Trial",
     featured: false,
   },
   {
-    name: "Growth",
+    name: "Pro",
     price: "$79",
     period: "/month",
-    description: "For growing teams managing multiple clients and campaigns.",
+    description: "For growing businesses that need more capacity and outbound capabilities.",
     features: [
-      "Up to 15 client portals",
-      "Custom domain",
-      "Outbound campaigns",
-      "CRM integrations",
+      "3 AI voice agents",
+      "Up to 500 calls/month",
+      "Inbound & outbound calls",
+      "CRM integration",
+      "Smart scheduling",
       "Advanced analytics",
       "Priority support",
-    ],
-    cta: "Start Free Trial",
-    featured: false,
-  },
-  {
-    name: "Scale",
-    price: "$249",
-    period: "/month",
-    description: "For established operations needing advanced automation at scale.",
-    features: [
-      "Unlimited client portals",
-      "Multi-provider engine",
-      "Automated billing (Stripe)",
-      "API & webhook access",
-      "Campaign automation",
-      "Dedicated support",
     ],
     cta: "Start Free Trial",
     featured: true,
   },
   {
-    name: "Pro",
-    price: "$499",
+    name: "Business",
+    price: "$199",
     period: "/month",
-    description: "Enterprise-grade with custom development and white-glove support.",
+    description: "For established businesses that need full automation at scale.",
     features: [
-      "Everything in Scale",
-      "Custom development",
-      "Dedicated infrastructure",
-      "SLA guarantees",
-      "White-glove onboarding",
-      "Account manager",
+      "Unlimited AI voice agents",
+      "Unlimited calls",
+      "Multi-location support",
+      "Custom voice & scripts",
+      "API & webhook access",
+      "Dedicated account manager",
+      "Phone & chat support",
     ],
-    cta: "Contact Sales",
+    cta: "Start Free Trial",
     featured: false,
   },
 ];
@@ -77,12 +63,12 @@ export default function Pricing() {
             Simple, transparent pricing
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-muted">
-            No per-minute markups. Pay a flat monthly fee, then pay your voice AI
-            providers directly at their rates. All profit is yours.
+            No hidden fees. No long-term contracts. Pick a plan that fits your
+            business and start automating calls today.
           </p>
         </div>
 
-        <div className="mt-16 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-16 grid gap-6 md:grid-cols-3">
           {plans.map((plan) => (
             <div
               key={plan.name}

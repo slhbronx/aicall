@@ -1,27 +1,27 @@
 const steps = [
   {
     number: "01",
-    title: "Connect Your Providers",
+    title: "Sign Up & Choose a Plan",
     description:
-      "Link your preferred voice AI providers (Vapi, Retell, ElevenLabs) and telephony in minutes. No code required.",
+      "Pick the plan that fits your business. Start with a 7-day free trial — no credit card required.",
   },
   {
     number: "02",
-    title: "Configure Your Agents",
+    title: "Set Up Your AI Agent",
     description:
-      "Set up AI voice agents with custom scripts, tone of voice, and business logic. Train them on your specific workflows.",
+      "Tell your AI agent about your business, services, and how you want calls handled. No technical skills needed.",
   },
   {
     number: "03",
-    title: "Launch Campaigns",
+    title: "Connect Your Phone",
     description:
-      "Upload contacts, set schedules, and launch automated calling campaigns. Monitor performance in real-time.",
+      "Forward your business number to AICall or get a new one. Your AI agent starts answering calls instantly.",
   },
   {
     number: "04",
-    title: "Scale & Optimize",
+    title: "Sit Back & Grow",
     description:
-      "Analyze call outcomes, refine agent scripts, and scale from 10 to 10,000+ calls per day with zero additional headcount.",
+      "Your AI agent handles calls 24/7 while you focus on your business. Monitor results from your dashboard anytime.",
   },
 ];
 
@@ -34,11 +34,11 @@ export default function HowItWorks() {
             How It Works
           </p>
           <h2 className="mt-4 text-3xl font-bold tracking-tight md:text-4xl">
-            Go live in under 30 minutes
+            Up and running in minutes
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-muted">
-            From setup to your first AI-powered call, the entire process takes
-            less than half an hour.
+            Getting started is simple. No technical knowledge required — just
+            sign up, set up your agent, and start taking calls.
           </p>
         </div>
 

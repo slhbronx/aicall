@@ -11,21 +11,21 @@ export default function Hero() {
           {/* Badge */}
           <div className="mb-8 inline-flex items-center gap-2 rounded-full border border-card-border bg-card px-4 py-1.5 text-xs text-muted">
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" />
-            Powered by enterprise-grade Voice AI
+            AI Voice Agents — Starting at $29/mo
           </div>
 
           {/* Heading */}
           <h1 className="max-w-4xl text-4xl font-bold leading-tight tracking-tight md:text-6xl md:leading-[1.1]">
-            Your AI Call Center.
+            Never Miss a Call Again.
             <br />
-            <span className="gradient-text">Always On. Always Sharp.</span>
+            <span className="gradient-text">Your AI Receptionist, 24/7.</span>
           </h1>
 
           {/* Subheading */}
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted md:text-xl">
-            Deploy intelligent voice agents that handle inbound and outbound
-            calls 24/7. Automate appointments, qualify leads, and scale your
-            operations — without adding headcount.
+            Let AI handle your business calls around the clock. Book appointments,
+            answer questions, qualify leads, and follow up with customers —
+            all on autopilot. Plans start at just $29/month.
           </p>
 
           {/* CTAs */}
@@ -48,7 +48,7 @@ export default function Hero() {
           <div className="mt-20 grid w-full max-w-3xl grid-cols-2 gap-8 border-t border-card-border pt-10 md:grid-cols-4">
             {[
               { value: "99.9%", label: "Uptime" },
-              { value: "500+", label: "Agencies" },
+              { value: "10K+", label: "Businesses" },
               { value: "<1s", label: "Response Time" },
               { value: "24/7", label: "Availability" },
             ].map((stat) => (
