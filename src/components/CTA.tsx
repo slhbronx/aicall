@@ -23,8 +23,8 @@ export default function CTA() {
               Ready to never miss a call again?
             </h2>
             <p className="mt-4 text-muted">
-              Start your 7-day free trial today. No credit card required. Set up
-              your AI agent in minutes and start taking calls right away.
+              Sign up today and set up your AI agent in minutes.
+              Start taking calls right away.
             </p>
 
             {submitted ? (

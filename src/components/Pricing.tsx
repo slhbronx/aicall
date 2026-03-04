@@ -12,7 +12,7 @@ const plans = [
       "Call recordings & transcripts",
       "Email support",
     ],
-    cta: "Start Free Trial",
+    cta: "Get Started",
     featured: false,
   },
   {
@@ -29,7 +29,7 @@ const plans = [
       "Advanced analytics",
       "Priority support",
     ],
-    cta: "Start Free Trial",
+    cta: "Get Started",
     featured: true,
   },
   {
@@ -46,7 +46,7 @@ const plans = [
       "Dedicated account manager",
       "Phone & chat support",
     ],
-    cta: "Start Free Trial",
+    cta: "Get Started",
     featured: false,
   },
 ];
@@ -131,7 +131,7 @@ export default function Pricing() {
         </div>
 
         <p className="mt-8 text-center text-sm text-muted">
-          All plans include a 7-day free trial. No credit card required.
+          No hidden fees. Cancel anytime.
         </p>
       </div>
     </section>
