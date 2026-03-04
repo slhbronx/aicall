@@ -34,7 +34,7 @@ export default function Hero() {
               href="#contact"
               className="rounded-lg bg-accent px-8 py-3.5 text-sm font-medium text-white transition-all hover:bg-accent-light hover:shadow-lg hover:shadow-accent/20"
             >
-              Start Free Trial
+              Get Started
             </a>
             <a
               href="#how-it-works"

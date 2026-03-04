@@ -3,7 +3,7 @@ const steps = [
     number: "01",
     title: "Sign Up & Choose a Plan",
     description:
-      "Pick the plan that fits your business. Start with a 7-day free trial — no credit card required.",
+      "Pick the plan that fits your business and get started right away.",
   },
   {
     number: "02",
